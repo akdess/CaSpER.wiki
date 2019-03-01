@@ -1,5 +1,3 @@
-CaSpER: Identification, visualization and integrative analysis of CNV events in multiscale resolution using single-cell or bulk RNA sequencing data
-
 CaSpER is a signal processing approach for identification, visualization, and integrative analysis of focal and large-scale CNV events in multiscale resolution using either bulk or single-cell RNA sequencing data.
 
 CaSpER is publicly available from https://github.com/akdess/CaSpER
